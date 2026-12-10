@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1084486879646",
+    "project_id": "uth-todo-d0cc9",
+    "storage_bucket": "uth-todo-d0cc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084486879646:android:c1798a349df046677bee8f",
+        "android_client_info": {
+          "package_name": "com.uth.todo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1084486879646-3abg9ms4die5gsggf4ivhn1oikhrb8k9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.uth.todo",
+            "certificate_hash": "6188f8d916abca764d070271ec24e5f73230c2d4"
+          }
+        },
+        {
+          "client_id": "1084486879646-80af549f4oc3odo2huon2da2enscm2pi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB98lj5zyPuAT3uiNopziQrdfvZarqBwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1084486879646-80af549f4oc3odo2huon2da2enscm2pi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
